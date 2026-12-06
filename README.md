@@ -1,5 +1,7 @@
 # Capstone-Project
 Does BAX respond to TP53 loss in Liver Hepatocellular Carcinoma (LIHC)?
+Gene - BAX
+Cancer Type - Liver Hepatocellular Carcinoma (LIHC)
 
 How to run the notebooks
 
